@@ -1,0 +1,209 @@
+﻿:root {
+        --fb-blue: #1877f2;
+        --bg: #f0f2f5;
+        --card: #ffffff;
+        --text: #1c1e21;
+        --muted: #65676b;
+        --line: #dadde1;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+      .topbar {
+        background: var(--card);
+        border-bottom: 1px solid var(--line);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+      }
+      .topbar-inner {
+        max-width: 760px;
+        margin: 0 auto;
+        height: 56px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 14px;
+      }
+      .brand {
+        font-weight: 700;
+        color: var(--fb-blue);
+        font-size: 22px;
+      }
+      .feed {
+        max-width: 760px;
+        margin: 16px auto 40px;
+        padding: 0 10px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        margin-bottom: 14px;
+        overflow: hidden;
+      }
+      .composer {
+        padding: 12px;
+      }
+      .composer-row {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      .avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .avatar-small {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .input {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: #f0f2f5;
+        padding: 10px 14px;
+        outline: none;
+        font-size: 14px;
+      }
+      .button-primary {
+        border: 0;
+        background: var(--fb-blue);
+        color: white;
+        border-radius: 8px;
+        padding: 8px 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .button-primary:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      .post-head {
+        padding: 12px;
+        display: flex;
+        gap: 10px;
+      }
+      .post-meta {
+        flex: 1;
+      }
+      .name {
+        font-weight: 600;
+        font-size: 15px;
+      }
+      .time {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .post-body {
+        padding: 0 12px 10px;
+        font-size: 15px;
+        line-height: 1.35;
+      }
+      .post-image {
+        width: 100%;
+        display: block;
+      }
+      .stats {
+        padding: 8px 12px;
+        color: var(--muted);
+        font-size: 13px;
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid var(--line);
+      }
+      .actions {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .action-btn {
+        border: 0;
+        background: transparent;
+        padding: 10px;
+        font-weight: 600;
+        color: var(--muted);
+        cursor: pointer;
+      }
+      .action-btn:hover {
+        background: #f2f3f5;
+      }
+      .action-btn.active {
+        color: var(--fb-blue);
+      }
+      .comments {
+        padding: 10px 12px 12px;
+      }
+      .comment {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .bubble {
+        background: #f0f2f5;
+        border-radius: 16px;
+        padding: 8px 10px;
+        flex: 1;
+      }
+      .bubble .name {
+        font-size: 13px;
+      }
+      .bubble-text {
+        font-size: 14px;
+        margin-top: 2px;
+      }
+      .comment-actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 4px;
+        font-size: 12px;
+      }
+      .link-btn {
+        border: 0;
+        background: transparent;
+        padding: 0;
+        color: var(--muted);
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .reply-list {
+        margin-top: 8px;
+      }
+      .reply-input-wrap {
+        margin-top: 6px;
+      }
+      .comment-input {
+        margin-top: 6px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .auth-wrap {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 16px;
+      }
+      .auth-card {
+        width: 100%;
+        max-width: 520px;
+      }
+
